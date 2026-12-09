@@ -3,7 +3,7 @@
 # Internet Observer IP Updater
 
 **A tiny client that reports a connection's current public IP to the
-[Internet Observer](https://github.com/blackburn2601/aws-internet-observer) service.**
+[Internet Observer](https://github.com/edv-wagner/aws-internet-observer) service.**
 
 ![Python](https://img.shields.io/badge/Python-3-3776ab)
 ![systemd](https://img.shields.io/badge/systemd-service-30d475)
@@ -60,7 +60,7 @@ Settings come from environment variables, or from a `.env` file next to the scri
 ## Getting started
 
 ```bash
-git clone git@github.com:blackburn2601/aws-internet-observer-ip-updater.git
+git clone git@github.com:edv-wagner/aws-internet-observer-ip-updater.git
 cd aws-internet-observer-ip-updater
 
 python3 -m venv venv
